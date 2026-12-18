@@ -1,18 +1,18 @@
 {
-  "version": "1.0.2",
-  "versionCode": 10002,
+  "version": "1.0.3",
+  "versionCode": 10003,
   "changes": [
-    "Hänger am TV behoben, schnellerer Start"
+    "Tonspurmenü zeigt nur gewählte Sprachen"
   ],
-  "page": "https://github.com/Dawwai/claude-tv-releases/releases/tag/v1.0.2",
+  "page": "https://github.com/Dawwai/claude-tv-releases/releases/tag/v1.0.3",
   "apks": {
     "tv": {
-      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.2/claude-tv-1.0.2.apk",
-      "sha256": "513ee62a7347380e6bf2c607eb070709c0817961ef81209192fe54915cd97e2e"
+      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.3/claude-tv-1.0.3.apk",
+      "sha256": "b141190e654002564e1f4d248853c685f0bc8fcf745765b89c783e5d066ed193"
     },
     "mobile": {
-      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.2/claude-tv-mobile-1.0.2.apk",
-      "sha256": "7592196332861340fefbf3605a257159cb296deceee90ff90c0ca7b6efdad3f9"
+      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.3/claude-tv-mobile-1.0.3.apk",
+      "sha256": "839d5fc6e04947c01f90d25ce9612ac7db1054ceb6d4195255632e41019a9530"
     }
   }
 }
