@@ -1,18 +1,18 @@
 {
-  "version": "1.0.4",
-  "versionCode": 10004,
+  "version": "1.0.5",
+  "versionCode": 10005,
   "changes": [
-    "Sprachfilter erkennt alle Schreibweisen"
+    "Sprachfilter genauer, aussortierte Gruppen sichtbar"
   ],
-  "page": "https://github.com/Dawwai/claude-tv-releases/releases/tag/v1.0.4",
+  "page": "https://github.com/Dawwai/claude-tv-releases/releases/tag/v1.0.5",
   "apks": {
     "tv": {
-      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.4/claude-tv-1.0.4.apk",
-      "sha256": "d0b763f64f6892741ab6dbf6fd6311b764c1fa7261c252b9e706b486d7f471ab"
+      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.5/claude-tv-1.0.5.apk",
+      "sha256": "e56bf69ceab12e0742af9dad3e725b7cb6ccfc9063e590daa068f679088acba0"
     },
     "mobile": {
-      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.4/claude-tv-mobile-1.0.4.apk",
-      "sha256": "96bea437e970d0f9dcd6f85daafe623e64fd12f798b9256d712ccfdbabadb857"
+      "url": "https://github.com/Dawwai/claude-tv-releases/releases/download/v1.0.5/claude-tv-mobile-1.0.5.apk",
+      "sha256": "61b12b7d35e5e242f508984826c38a3956c0f3c140133761a901ae09c27b1a88"
     }
   }
 }
